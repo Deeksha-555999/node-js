@@ -1,0 +1,15 @@
+{
+  "name": "js",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "inddex.js",
+  "scripts": {
+    "dev": "node inddex.js"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
